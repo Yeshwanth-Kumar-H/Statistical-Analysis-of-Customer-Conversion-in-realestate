@@ -48,6 +48,16 @@ Referrals are the most potent lead source. While walk-ins are common, referrals 
 
 ---
 
+## 📈 Visual Dashboards (`Stats_Project_Final_1_code.ipynb`)
+
+### Descriptive Statistics & Conversion Overview
+![Descriptive Statistics Dashboard](assets/descriptive_statistics_dashboard.png)
+
+### Conditional Probability Analysis
+![Probability Analysis Dashboard](assets/probability_analysis_dashboard.png)
+
+---
+
 ## 🚀 Business Recommendations (Implementation Plan)
 Based on the analysis, the following strategic actions are recommended:
 1. **CRM Integration:** Integrate these probability scores into CRM dashboards to flag high-potential leads instantly.
@@ -58,9 +68,10 @@ Based on the analysis, the following strategic actions are recommended:
 ---
 
 ## 🛠 Skills & Tools Applied
-* **Statistical Analysis:** Probability, Hypothesis Testing, Correlation.
-* **Data Cleaning:** Handling missing data, standardization.
-* **Business Intelligence:** Translating stats into revenue strategy.
+* **Python & Libraries:** `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn` (implemented in `Stats_Project_Final_1_code.ipynb`)
+* **Statistical Analysis:** Descriptive Statistics, Conditional Probability, Chi-Square / t-test / ANOVA Hypothesis Testing, Correlation Analysis
+* **Data Cleaning:** Handling missing values, column standardization
+* **Business Intelligence:** Translating statistical findings into sales prioritization strategy
 
 ---
 
