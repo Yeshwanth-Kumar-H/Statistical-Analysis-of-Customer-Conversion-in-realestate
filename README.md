@@ -1,6 +1,6 @@
 # Predicting Customer Conversion in Real Estate 🏠📊
 
-A 1st-semester MSc Big Data Analytics student project exploring real estate walk-in data using Python and basic statistics.
+An MSc Big Data Analytics statistical analysis project exploring real estate walk-in data using Python.
 
 ---
 
