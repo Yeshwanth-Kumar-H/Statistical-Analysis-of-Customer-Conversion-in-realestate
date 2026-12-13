@@ -30,7 +30,7 @@ Real estate sales teams talk to many walk-in customers every day, but only some 
 
 ---
 
-## 3. Results & Solution
+## 3. Results
 
 ### Key Findings
 * **Referrals Convert Best:** **Referrals** converted at **63.6%**, compared to **15.1%** from Digital Ads and **12.0%** from Hoardings.
